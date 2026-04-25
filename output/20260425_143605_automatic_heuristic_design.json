@@ -1,0 +1,104 @@
+{
+  "topic": "Automatic heuristic design",
+  "model": "gpt-4o-mini",
+  "generated_at": "2026-04-25T14:36:05.997741",
+  "stats": {
+    "total_generated": 3,
+    "passed_novelty": 3
+  },
+  "ideas": [
+    {
+      "title": "Cross-Disciplinary Heuristic Transfer Learning",
+      "problem": "Most heuristic design methods are confined to specific domains and lack the ability to leverage knowledge from related fields, which could lead to suboptimal solutions.",
+      "proposed_approach": "Implement a transfer learning approach where heuristics developed in one domain (e.g., routing problems) are adapted and optimized for use in another domain (e.g., resource allocation). Use a meta-learning framework to guide the adaptation process by identifying common patterns and transferable strategies between the domains.",
+      "expected_contribution": "This would enable more efficient heuristic design by utilizing knowledge across domains, resulting in innovative solutions and reduced design times.",
+      "keywords": [
+        "transfer learning",
+        "cross-disciplinary",
+        "meta-learning"
+      ],
+      "difficulty": "medium",
+      "novelty": {
+        "is_novel": true,
+        "novelty_score": 0.7,
+        "similar_papers": [
+          "Experience-Guided Reflective Co-Evolution of Prompts and Heuristics for Automatic Algorithm Design",
+          "MeLA: A Metacognitive LLM-Driven Architecture for Automatic Heuristic Design",
+          "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design"
+        ],
+        "reasoning": "The proposed research idea of cross-disciplinary heuristic transfer learning showcases a unique angle by applying transfer learning principles across various domains, which is not explicitly elaborated in the existing literature. While elements of heuristic adaptation and automatic design exist in previous works, this study's focus on leveraging knowledge from diverse fields through a meta-learning framework indicates a novel integration rather than a straightforward extension. However, there are overlaps with prior research that explores similar heuristic adaptations, hence the score reflects a genuinely novel approach but not entirely original in the broader context."
+      },
+      "score": {
+        "novelty": 7.0,
+        "feasibility": 7,
+        "impact": 8,
+        "clarity": 6,
+        "total": 7.1,
+        "summary": "The approach leverages transfer learning, making it feasible and impactful, but could improve in specificity regarding methodology."
+      }
+    },
+    {
+      "title": "Hybrid Multi-Objective Optimization with Self-Adjusting Heuristics",
+      "problem": "Current heuristic methods often optimize for a single objective, neglecting the multi-objective nature of many real-world problems, leading to trade-offs that are not explored.",
+      "proposed_approach": "Create a hybrid optimization framework that employs self-adjusting heuristics to balance multiple objectives simultaneously. Utilize a genetic algorithm combined with LLM-driven heuristic generation to dynamically adjust strategies based on evolving trade-off performances across objectives.",
+      "expected_contribution": "This research aim is to enhance the capability of heuristic algorithms to handle multi-objective problems, providing more comprehensive and effective solutions for complex optimization tasks.",
+      "keywords": [
+        "multi-objective optimization",
+        "genetic algorithms",
+        "self-adjusting heuristics"
+      ],
+      "difficulty": "high",
+      "novelty": {
+        "is_novel": false,
+        "novelty_score": 0.4,
+        "similar_papers": [
+          "Experience-Guided Reflective Co-Evolution of Prompts and Heuristics for Automatic Algorithm Design",
+          "MeLA: A Metacognitive LLM-Driven Architecture for Automatic Heuristic Design",
+          "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design",
+          "Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model",
+          "HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design"
+        ],
+        "reasoning": "The proposed research idea combines elements of hybrid multi-objective optimization with self-adjusting heuristics using genetic algorithms and LLMs, which overlaps significantly with existing literature focused on multi-objective optimization and heuristic design. While the combination of LLMs and heuristic optimization offers some unique aspects, many of the core methodologies exist in previously published work, indicating that this research largely builds upon rather than fundamentally innovates within the field."
+      },
+      "score": {
+        "novelty": 4.0,
+        "feasibility": 6,
+        "impact": 8,
+        "clarity": 7,
+        "total": 5.95,
+        "summary": "The proposal presents a promising approach to multi-objective optimization, though implementation may be challenging due to its complexity."
+      }
+    },
+    {
+      "title": "Dynamic Constraint Adaptation in Heuristic Design using LLMs",
+      "problem": "Existing approaches to automatic heuristic design often assume static constraints, limiting their adaptability to changing environments or requirements.",
+      "proposed_approach": "Develop a framework that integrates dynamic constraint adaptation in heuristic design processes. Utilize reinforcement learning to train LLMs to adjust heuristic parameters and strategies in real-time based on feedback from evolving problem constraints, enabling the heuristics to remain effective in diverse scenarios.",
+      "expected_contribution": "If successful, this research would contribute a more flexible and robust heuristic design method capable of adjusting to real-time constraints, thus improving efficiency in dynamic optimization problems.",
+      "keywords": [
+        "dynamic constraints",
+        "LLM",
+        "reinforcement learning"
+      ],
+      "difficulty": "high",
+      "novelty": {
+        "is_novel": false,
+        "novelty_score": 0.4,
+        "similar_papers": [
+          "Experience-Guided Reflective Co-Evolution of Prompts and Heuristics for Automatic Algorithm Design",
+          "MeLA: A Metacognitive LLM-Driven Architecture for Automatic Heuristic Design",
+          "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design",
+          "HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design"
+        ],
+        "reasoning": "The proposed research idea of dynamic constraint adaptation in heuristic design using LLMs overlaps significantly with several existing works that address the use of heuristics in dynamic and complex environments. Specifically, papers on LLM-driven approaches for heuristic design and adaptations emphasize similar themes of adaptability and the integration of feedback mechanisms. While there are elements of novelty in using reinforcement learning for real-time adjustments, the core concept draws heavily from ongoing research in the field, which demonstrates existing frameworks and methodologies focused on similar objectives."
+      },
+      "score": {
+        "novelty": 4.0,
+        "feasibility": 5,
+        "impact": 8,
+        "clarity": 7,
+        "total": 5.7,
+        "summary": "The proposal offers a promising approach to enhance heuristic design, but the technical complexity may hinder implementation."
+      }
+    }
+  ]
+}
